@@ -1,0 +1,7 @@
+torch>=2.1
+transformers==4.44.2
+accelerate>=0.33
+sentencepiece>=0.2
+safetensors>=0.4
+numpy<2
+pillow
